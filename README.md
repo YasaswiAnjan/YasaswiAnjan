@@ -4,7 +4,8 @@
 
 ## 📌 About Me
 - 🎓 ML & NLP student, researcher and builder — I turn research ideas into working systems.
-- 🧧 Currently exploring temporal knowledge graphs, adaptive-depth Transformers and RAG-based question generation.
+- 🤖 Currently learning agentic AI: how LLM agents break down a goal, choose and call tools, keep context across steps, and check their own work before handing back an answer.
+- 🧠 Building with temporal knowledge graphs, adaptive-depth Transformers and RAG-based question generation.
 - 📫 Open to research collaborations and conversations about NLP — reach me below.
 
 ## 🚀 Featured Project
@@ -31,27 +32,17 @@
 
 📄 **Paper:** IEEE Access format (`paper_with_equations.tex` in the repo) · 🔗 **[View the code](https://github.com/YasaswiAnjan/Temporal-graph)**
 
-**More work:** [CRADT](https://github.com/YasaswiAnjan/CRADT) (adaptive-depth Transformer) · [plytek](https://plytek.vercel.app) ([source](https://github.com/YasaswiAnjan/plytek)) · [Enter-The-Matrix](https://github.com/YasaswiAnjan/Enter-The-Matrix) · CAL-QG / Questrix (RAG question generation, local)
+## 🧩 Other Projects
 
-## 🛠️ Languages & Tools
+| Project | What it is | Built with |
+| :--- | :--- | :--- |
+| **[CRADT](https://github.com/YasaswiAnjan/CRADT)** | Compute-Regularized Adaptive Depth Transformer — per-sample halting, a differentiable compute penalty and warm-started layer growth | PyTorch · Hugging Face Transformers |
+| **[CAL-QG / Questrix](https://github.com/YasaswiAnjan)** | A curriculum-grounded, RAG-enabled question generation engine with difficulty-controlled question banks and a quiz UI (code local, demo on request) | Python · FastAPI · Groq LLM · React |
+| **[plytek](https://plytek.vercel.app) · [source](https://github.com/YasaswiAnjan/plytek)** | A live site for a plywood and timberwood brand | HTML · CSS |
+| **[Enter-The-Matrix](https://github.com/YasaswiAnjan/Enter-The-Matrix)** | A dependency-free HTML5 canvas digital-rain animation | Canvas · JavaScript |
 
-> ## Programming Languages
-<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
-
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
+- **CRADT** reports 94.0% SST-2, 100.0% IMDB and 85.1% Yelp at 0.421 ms/sample, averaging 3.45 of 4 layers — *note: those accuracies are measured on the training split, so they are in-sample; the depth and latency figures are the reliable part.*
+- **CAL-QG / Questrix** runs as three local services (frontend, API and AI service) with retry/backoff around the LLM rate limit; difficulty labels are title-case (`Easy` / `Medium` / `Hard`).
 
 ## 🔗 Connect with Me
 <p align="center"><a href="https://github.com/YasaswiAnjan" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Github.svg" alt="GitHub" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:yasawianjan@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
