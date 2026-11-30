@@ -39,7 +39,6 @@
 | **[CRADT](https://github.com/YasaswiAnjan/CRADT)** | Compute-Regularized Adaptive Depth Transformer — per-sample halting, a differentiable compute penalty and warm-started layer growth | PyTorch · Hugging Face Transformers |
 | **[CAL-QG / Questrix](https://github.com/YasaswiAnjan)** | A curriculum-grounded, RAG-enabled question generation engine with difficulty-controlled question banks and a quiz UI (code local, demo on request) | Python · FastAPI · Groq LLM · React |
 | **[hallucination-detector](https://github.com/YasaswiAnjan/hallucination-detector)** | Two-signal hallucination detector (semantic inconsistency + internal logit entropy) with a reproducible Colab benchmark; measured evaluation found no signal above the always-factual baseline | Python · PyTorch · Transformers · scikit-learn |
-| **[plytek](https://plytek.vercel.app)** | A live site for a plywood and timberwood brand | HTML · CSS |
 | **[Enter-The-Matrix](https://github.com/YasaswiAnjan/Enter-The-Matrix)** | A dependency-free HTML5 canvas digital-rain animation | Canvas · JavaScript |
 
 - **CRADT** reports 94.0% SST-2, 100.0% IMDB and 85.1% Yelp at 0.421 ms/sample, averaging 3.45 of 4 layers — *note: those accuracies are measured on the training split, so they are in-sample; the depth and latency figures are the reliable part.*
